@@ -1,3 +1,5 @@
+![logo-restaurante-escola](https://user-images.githubusercontent.com/62123170/173895644-c3c520fb-eb10-4b34-972e-aed169fc5850.png)
+
 Este documento contempla a construção do projeto interdisciplinar proposto pelos Prof. Me. Ciro Cirne Trindade e Prof. Me. Thiago Ferauche, baseando-se no conteúdo ministrado nas disciplinas Programação para Ambientes Distribuídos e Arquitetura e Projeto de Software I. 
 
 O projeto abrange um sistema que pode realizar o cadastro de alunos, turmas e os registros de ocorrências, advertências e notas dos alunos para gestão educacional e profissional.
@@ -5,7 +7,6 @@ O projeto abrange um sistema que pode realizar o cadastro de alunos, turmas e os
 Além disso, o projeto foca na automação na emissão de documentos dos alunos, reduzindo o trabalho manual e otimizando o tempo dos usuários em contato com o sistema.
 
 Os diagramas que usamos foram:
-![logo-restaurante-escola](https://user-images.githubusercontent.com/62123170/173895644-c3c520fb-eb10-4b34-972e-aed169fc5850.png)
 
 
 - Diagrama de Componentes:
