@@ -2,6 +2,8 @@
 
 O Projeto Social Restaurante-Escola Estação Bistró promove a transformação na vida de jovens, capacitando-os profissionalmente para o mercado de trabalho, além de difundir a Gastronomia Caiçara, patrimônio cultural da nossa região.
 
+O projeto possui o apoio da Prefeitura de Santos, além de diversos outros apoiadores da Baixada Santista.
+
 Os diagramas que usamos foram:
 
 
