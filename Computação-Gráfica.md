@@ -1,0 +1,1 @@
+# Modelo do logotipo 3D
