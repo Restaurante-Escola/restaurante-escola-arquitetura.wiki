@@ -11,5 +11,5 @@
 # Modelo EAP
 Modelo EAP que facilita o escopo do projeto decompondo-o em partes menores e facilmente gerenciáveis.
 
-![EAP](https://user-images.githubusercontent.com/62123170/173906790-5c8ffe4e-4d73-4d18-9cac-b516cb9a7167.jpg)
+![f3f37477-7fe6-49c6-bcad-e4f9dc61f0fd](https://user-images.githubusercontent.com/62123170/173932205-3959416c-6a78-4ddb-804f-feee336038fb.jpg)
 
