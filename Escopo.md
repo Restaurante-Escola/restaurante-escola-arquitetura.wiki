@@ -5,7 +5,7 @@
 
 
 ## Requisitos não funcionais
-![requisitos nao funcionais](https://user-images.githubusercontent.com/62123170/173905008-d81548a5-42e4-4fe5-b744-5fb313a4fc1b.png)
+![requisitos nao funcionais](https://user-images.githubusercontent.com/62123170/173920344-b9662ad6-9484-489c-98b2-b44bfb4d851d.png)
 
 
 # Modelo EAP
