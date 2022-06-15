@@ -7,6 +7,8 @@
 
 [Repositório do fork da API (Clonar da Main):](https://github.com/Hwooh/restaurante-escola-api/tree/main   )
 
+## Como iniciar
+
 1. Abrir a API 
 
 1. Mudar o application.properties para usar a porta desejada, no caso a minha é 3306
