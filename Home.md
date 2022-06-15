@@ -4,10 +4,8 @@ O Projeto Social Restaurante-Escola Estação Bistró promove a transformação 
 
 O projeto possui o apoio da Prefeitura de Santos, além de diversos outros apoiadores da Baixada Santista.
 
-Documentação geral do projeto:
+* Documentação geral do projeto [aqui](https://drive.google.com/drive/folders/1XoGxlJ62-ubY0FZCak1bkB2hO-9TqX3v)
 
-Sobre a área de Gestão de Projetos, fizemos o Termo de Abertura do Projeto:
-- Termo de abertura do Projeto [aqui](https://drive.google.com/file/d/1cO_qBFkl-zo6Nc6HpBzZg_rNgUGiD3JF/view?usp=sharing)
 
 
 
