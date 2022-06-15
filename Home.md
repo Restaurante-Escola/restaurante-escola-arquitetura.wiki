@@ -1,10 +1,6 @@
 ![logo-restaurante-escola](https://user-images.githubusercontent.com/62123170/173895644-c3c520fb-eb10-4b34-972e-aed169fc5850.png)
 
-Este documento contempla a construção do projeto interdisciplinar proposto pelos Prof. Me. Ciro Cirne Trindade e Prof. Me. Thiago Ferauche, baseando-se no conteúdo ministrado nas disciplinas Programação para Ambientes Distribuídos e Arquitetura e Projeto de Software I. 
-
-O projeto abrange um sistema que pode realizar o cadastro de alunos, turmas e os registros de ocorrências, advertências e notas dos alunos para gestão educacional e profissional.
-
-Além disso, o projeto foca na automação na emissão de documentos dos alunos, reduzindo o trabalho manual e otimizando o tempo dos usuários em contato com o sistema.
+O Projeto Social Restaurante-Escola Estação Bistró promove a transformação na vida de jovens, capacitando-os profissionalmente para o mercado de trabalho, além de difundir a Gastronomia Caiçara, patrimônio cultural da nossa região.
 
 Os diagramas que usamos foram:
 
