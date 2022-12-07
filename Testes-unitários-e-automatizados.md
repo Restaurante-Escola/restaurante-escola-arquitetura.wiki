@@ -11,10 +11,12 @@
 
 [Arquivo de testes JUnit](https://github.com/Hwooh/Restaurante-Entregas/blob/main/RestauranteApplicationTests.java   )
 
-Requisitos: Abrir o repositório da API -> ir na pasta tests -> abrir o arquivo .java -> clicar com o botão direito -> run as Junit Test
+**Requisitos:** 
+Abrir o repositório da API -> ir na pasta tests -> abrir o arquivo .java -> clicar com o botão direito -> run as Junit Test
 
 ## Gravações Selenium
 
 [Arquivo de gravações Selenium](https://github.com/Hwooh/Restaurante-Entregas/blob/main/RESTAURANTE-ESCOLA-WEB-TESTES.side   )
 
-Requisitos para execução do testes do selenium: Para executar em localhost, é necessário ter a API rodando em localhost também e executar a gravação dos testes. 
+**Requisitos para execução do testes do selenium: **
+Para executar em localhost, é necessário ter a API rodando em localhost também e executar a gravação dos testes. 
