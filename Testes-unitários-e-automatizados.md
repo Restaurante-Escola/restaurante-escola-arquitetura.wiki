@@ -18,5 +18,5 @@ Abrir o repositório da API -> ir na pasta tests -> abrir o arquivo .java -> cli
 
 [Arquivo de gravações Selenium](https://github.com/Hwooh/Restaurante-Entregas/blob/main/RESTAURANTE-ESCOLA-WEB-TESTES.side   )
 
-**Requisitos para execução do testes do selenium: **
+**Requisitos para execução do testes do selenium:**
 Para executar em localhost, é necessário ter a API rodando em localhost também e executar a gravação dos testes. 
