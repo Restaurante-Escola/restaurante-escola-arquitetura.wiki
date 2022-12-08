@@ -4,7 +4,7 @@
 
 # Testes JUnit
 
-[Arquivo de testes JUnit](https://github.com/Restaurante-Escola/restaurante-escola-arquitetura/blob/main/RestauranteApplicationTests.java   )
+[Arquivo de testes JUnit](https://github.com/Restaurante-Escola/restaurante-escola-api/tree/dev   )
 
 **Requisitos:** 
 Abrir o repositório da API -> ir na pasta tests -> abrir o arquivo .java -> clicar com o botão direito -> run as Junit Test
