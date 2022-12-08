@@ -2,12 +2,12 @@
 
 [Repositório API](https://github.com/Restaurante-Escola/restaurante-escola-api/tree/dev   )
 
+**Requisitos:** 
+Abrir o repositório da API -> ir na pasta tests -> abrir o arquivo .java -> clicar com o botão direito -> run as Junit Test
+
 # Plano de Testes
 
 [Documento de nosso Plano de Testes](https://github.com/Restaurante-Escola/restaurante-escola-arquitetura/blob/main/Plano_de_testes_APP.docx   )
-
-**Requisitos:** 
-Abrir o repositório da API -> ir na pasta tests -> abrir o arquivo .java -> clicar com o botão direito -> run as Junit Test
 
 # Gravações Selenium
 
